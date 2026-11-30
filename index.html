@@ -82,6 +82,56 @@ cpietsch@gmail.com
 </head>
 
 <body>
+  <div id="auth-gate" style="position:fixed;inset:0;z-index:99999;background:#1c1e1f;color:#f7efcd;display:flex;align-items:center;justify-content:center;font-family:'Lato',sans-serif;">
+  <form id="auth-form" style="display:flex;flex-direction:column;gap:12px;width:min(320px,88vw);text-align:center;">
+    <h2 style="margin:0 0 4px;font-size:20px;font-weight:700;">Zugang geschützt</h2>
+    <p style="margin:0 0 8px;font-size:14px;opacity:0.8;">Bitte Passwort eingeben:</p>
+    <input id="auth-input" type="password" placeholder="Passwort" autocomplete="current-password" required
+      style="padding:10px 12px;border:1px solid #555;border-radius:4px;background:#2a2d2f;color:#fff;font-size:15px;outline:none;" />
+    <button type="submit"
+      style="padding:10px 12px;border:none;border-radius:4px;background:#f7efcd;color:#1c1e1f;font-weight:700;font-size:15px;cursor:pointer;">
+      Anmelden
+    </button>
+    <div id="auth-error" style="color:#ff6b6b;font-size:13px;min-height:18px;"></div>
+  </form>
+</div>
+
+<script>
+  (function () {
+    var PASSWORD = "Marienallee";
+    var STORAGE_KEY = "vikus_unlocked";
+
+    var gate = document.getElementById("auth-gate");
+    var form = document.getElementById("auth-form");
+    var input = document.getElementById("auth-input");
+    var errorBox = document.getElementById("auth-error");
+
+    if (sessionStorage.getItem(STORAGE_KEY) === "1") {
+      gate.remove();
+      return;
+    }
+
+    // Verhindert, dass Tastatureingaben die Suche oder Shortcuts im Hintergrund auslösen
+    gate.addEventListener("keydown", function (e) {
+      e.stopPropagation();
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (input.value === PASSWORD) {
+        sessionStorage.setItem(STORAGE_KEY, "1");
+        gate.remove();
+        window.dispatchEvent(new Event("resize"));
+      } else {
+        errorBox.textContent = "Falsches Passwort.";
+        input.value = "";
+        input.focus();
+      }
+    });
+
+    input.focus();
+  })();
+</script>
   <div id="hiddenreload"></div>
 
   <div class="search"></div>
