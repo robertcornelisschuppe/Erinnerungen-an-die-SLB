@@ -1,6 +1,8 @@
 # Bibliothekserinnerungen
 
-Die SLUB Dresden und ihre Vorgängerinstitutionen, die Sächsische Landesbibliothek sowie die Bibliothek der TU Dresden, haben eine lange und bewegte Geschichte. In diesem Projekt berichten ehemalige Mitarbeitende von ihrer Arbeit in diesen Bibliotheken. Dabei liegt der Fokus auf der DDR- und Wendezeit. Wie politische Gegebenheiten die Arbeitswelt beeinflussten spielt dabei genauso eine Rolle wie die sich wandelnden Formen von Zusammenarbeit. Auf diese Weise dokumentiert <i>Bibliothekserinnerungen</i> nicht nur die Entstehung und Entwicklung der SLUB Dresden, sondern trägt auch zu einer Geschichtsschreibung von unten bei.
+Die SLUB Dresden und ihre Vorgängerinstitutionen, die Sächsische Landesbibliothek sowie die Bibliothek der TU Dresden, haben eine lange und bewegte Geschichte. In diesem Projekt berichten ehemalige Mitarbeitende von ihrer Arbeit in diesen Bibliotheken. Dabei liegt der Fokus auf der DDR- und Wendezeit. Wie politische Gegebenheiten die Arbeitswelt beeinflussten spielt dabei genauso eine Rolle wie die sich wandelnden Formen von Zusammenarbeit. Auf diese Weise dokumentiert <i>Bibliothekserinnerungen</i> nicht nur die Entstehung und Entwicklung der SLUB Dresden, sondern trägt auch zu einer Geschichtsschreibung von unten bei. 
+
+Bitte beachten Sie, dass es sich bei den präsentierten Videos um die Perspektiven einzelner Personen handelt! Die besprochenen historischen Zusammenhänge sind oft komplex. Zeitzeug:innenberichte können einen wertvollen Beitrag zur Geschichtsschreibung leisten, vermitteln aber nicht zwingend immer das komplette Bild einer gegebenen Situation.
 
 ![tags](img/infobar_tags.svg)
 
